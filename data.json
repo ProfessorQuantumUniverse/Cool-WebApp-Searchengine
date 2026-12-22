@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-29",
+  "updated": "2026-12-22",
   "categories": [
     {
       "id": "maps",
@@ -97,6 +97,21 @@
       ],
       "added": "2026-01-31",
       "source": "bookmarks"
+    },
+    {
+      "id": "nancy-grace",
+      "name": "Nancy Grace Roman Telescope Imaging Simulation",
+      "tagline": "Understand how the NASA's frontier Space Telescope takes pictures.",
+      "description": "A browser puzzle built around NASA's Roman telescope, whose camera is 18 separate detectors with blind seams between them. You aim and shoot until every star is caught, and each of the 10 star fields has exactly one set of aims that matches par.",
+      "url": "https://artigram.cafeboon.com/p/4kjvd2c",
+      "category": "learning",
+      "tags": [
+        "NASA",
+        "simulation",
+        "interactive"
+      ],
+      "added": "2026-12-22",
+      "source": "issues"
     },
     {
       "id": "3d-contentcentral",
