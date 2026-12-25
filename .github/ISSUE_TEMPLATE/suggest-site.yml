@@ -5,7 +5,10 @@ labels: [suggestion]
 body:
   - type: markdown
     attributes:
-      value: Thanks for the tip! Fields filled in on the website are already here; check them and submit.
+      value: |
+        Thanks for the tip! Fields filled in on the website are already here; check them, answer the last two questions and submit.
+
+        **Please no mass submissions.** Your own projects are welcome, but suggestions posted to many lists at once will be closed without review.
   - type: input
     id: url
     attributes:
@@ -35,5 +38,22 @@ body:
     attributes:
       label: Why it's cool
       description: One or two sentences on what the site does.
+    validations:
+      required: true
+  - type: dropdown
+    id: own-project
+    attributes:
+      label: Is this your own project?
+      description: Either answer is fine, just be open about it.
+      options:
+        - "No, I just like it"
+        - "Yes, I made it or work on it"
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: Which similar site in the catalogue do you know, and what does yours do differently?
+      description: Name one site that is already listed and say in a sentence or two how this one differs.
     validations:
       required: true
